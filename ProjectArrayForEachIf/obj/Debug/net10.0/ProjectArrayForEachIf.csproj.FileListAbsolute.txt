@@ -1,0 +1,14 @@
+C:\Users\fpantoja\OneDrive - Apex Systems\Desktop\IA Prompts\ManualToSDET\ChsarpProjects\ProjectArrayForEachIf\bin\Debug\net10.0\ProjectArrayForEachIf.exe
+C:\Users\fpantoja\OneDrive - Apex Systems\Desktop\IA Prompts\ManualToSDET\ChsarpProjects\ProjectArrayForEachIf\bin\Debug\net10.0\ProjectArrayForEachIf.deps.json
+C:\Users\fpantoja\OneDrive - Apex Systems\Desktop\IA Prompts\ManualToSDET\ChsarpProjects\ProjectArrayForEachIf\bin\Debug\net10.0\ProjectArrayForEachIf.runtimeconfig.json
+C:\Users\fpantoja\OneDrive - Apex Systems\Desktop\IA Prompts\ManualToSDET\ChsarpProjects\ProjectArrayForEachIf\bin\Debug\net10.0\ProjectArrayForEachIf.dll
+C:\Users\fpantoja\OneDrive - Apex Systems\Desktop\IA Prompts\ManualToSDET\ChsarpProjects\ProjectArrayForEachIf\bin\Debug\net10.0\ProjectArrayForEachIf.pdb
+C:\Users\fpantoja\OneDrive - Apex Systems\Desktop\IA Prompts\ManualToSDET\ChsarpProjects\ProjectArrayForEachIf\obj\Debug\net10.0\ProjectArrayForEachIf.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fpantoja\OneDrive - Apex Systems\Desktop\IA Prompts\ManualToSDET\ChsarpProjects\ProjectArrayForEachIf\obj\Debug\net10.0\ProjectArrayForEachIf.AssemblyInfoInputs.cache
+C:\Users\fpantoja\OneDrive - Apex Systems\Desktop\IA Prompts\ManualToSDET\ChsarpProjects\ProjectArrayForEachIf\obj\Debug\net10.0\ProjectArrayForEachIf.AssemblyInfo.cs
+C:\Users\fpantoja\OneDrive - Apex Systems\Desktop\IA Prompts\ManualToSDET\ChsarpProjects\ProjectArrayForEachIf\obj\Debug\net10.0\ProjectArrayForEachIf.csproj.CoreCompileInputs.cache
+C:\Users\fpantoja\OneDrive - Apex Systems\Desktop\IA Prompts\ManualToSDET\ChsarpProjects\ProjectArrayForEachIf\obj\Debug\net10.0\ProjectArrayForEachIf.dll
+C:\Users\fpantoja\OneDrive - Apex Systems\Desktop\IA Prompts\ManualToSDET\ChsarpProjects\ProjectArrayForEachIf\obj\Debug\net10.0\refint\ProjectArrayForEachIf.dll
+C:\Users\fpantoja\OneDrive - Apex Systems\Desktop\IA Prompts\ManualToSDET\ChsarpProjects\ProjectArrayForEachIf\obj\Debug\net10.0\ProjectArrayForEachIf.pdb
+C:\Users\fpantoja\OneDrive - Apex Systems\Desktop\IA Prompts\ManualToSDET\ChsarpProjects\ProjectArrayForEachIf\obj\Debug\net10.0\ProjectArrayForEachIf.genruntimeconfig.cache
+C:\Users\fpantoja\OneDrive - Apex Systems\Desktop\IA Prompts\ManualToSDET\ChsarpProjects\ProjectArrayForEachIf\obj\Debug\net10.0\ref\ProjectArrayForEachIf.dll

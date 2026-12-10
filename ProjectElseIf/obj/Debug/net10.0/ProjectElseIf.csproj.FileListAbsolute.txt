@@ -1,0 +1,14 @@
+C:\Users\fpantoja\OneDrive - Apex Systems\Desktop\IA Prompts\ManualToSDET\ChsarpProjects\ProjectElseIf\bin\Debug\net10.0\ProjectElseIf.exe
+C:\Users\fpantoja\OneDrive - Apex Systems\Desktop\IA Prompts\ManualToSDET\ChsarpProjects\ProjectElseIf\bin\Debug\net10.0\ProjectElseIf.deps.json
+C:\Users\fpantoja\OneDrive - Apex Systems\Desktop\IA Prompts\ManualToSDET\ChsarpProjects\ProjectElseIf\bin\Debug\net10.0\ProjectElseIf.runtimeconfig.json
+C:\Users\fpantoja\OneDrive - Apex Systems\Desktop\IA Prompts\ManualToSDET\ChsarpProjects\ProjectElseIf\bin\Debug\net10.0\ProjectElseIf.dll
+C:\Users\fpantoja\OneDrive - Apex Systems\Desktop\IA Prompts\ManualToSDET\ChsarpProjects\ProjectElseIf\bin\Debug\net10.0\ProjectElseIf.pdb
+C:\Users\fpantoja\OneDrive - Apex Systems\Desktop\IA Prompts\ManualToSDET\ChsarpProjects\ProjectElseIf\obj\Debug\net10.0\ProjectElseIf.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fpantoja\OneDrive - Apex Systems\Desktop\IA Prompts\ManualToSDET\ChsarpProjects\ProjectElseIf\obj\Debug\net10.0\ProjectElseIf.AssemblyInfoInputs.cache
+C:\Users\fpantoja\OneDrive - Apex Systems\Desktop\IA Prompts\ManualToSDET\ChsarpProjects\ProjectElseIf\obj\Debug\net10.0\ProjectElseIf.AssemblyInfo.cs
+C:\Users\fpantoja\OneDrive - Apex Systems\Desktop\IA Prompts\ManualToSDET\ChsarpProjects\ProjectElseIf\obj\Debug\net10.0\ProjectElseIf.csproj.CoreCompileInputs.cache
+C:\Users\fpantoja\OneDrive - Apex Systems\Desktop\IA Prompts\ManualToSDET\ChsarpProjects\ProjectElseIf\obj\Debug\net10.0\ProjectElseIf.dll
+C:\Users\fpantoja\OneDrive - Apex Systems\Desktop\IA Prompts\ManualToSDET\ChsarpProjects\ProjectElseIf\obj\Debug\net10.0\refint\ProjectElseIf.dll
+C:\Users\fpantoja\OneDrive - Apex Systems\Desktop\IA Prompts\ManualToSDET\ChsarpProjects\ProjectElseIf\obj\Debug\net10.0\ProjectElseIf.pdb
+C:\Users\fpantoja\OneDrive - Apex Systems\Desktop\IA Prompts\ManualToSDET\ChsarpProjects\ProjectElseIf\obj\Debug\net10.0\ProjectElseIf.genruntimeconfig.cache
+C:\Users\fpantoja\OneDrive - Apex Systems\Desktop\IA Prompts\ManualToSDET\ChsarpProjects\ProjectElseIf\obj\Debug\net10.0\ref\ProjectElseIf.dll

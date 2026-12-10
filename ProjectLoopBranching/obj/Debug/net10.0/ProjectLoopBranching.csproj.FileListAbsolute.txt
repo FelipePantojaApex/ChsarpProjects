@@ -1,0 +1,14 @@
+C:\Users\fpantoja\OneDrive - Apex Systems\Desktop\IA Prompts\ManualToSDET\ChsarpProjects\ProjectLoopBranching\bin\Debug\net10.0\ProjectLoopBranching.exe
+C:\Users\fpantoja\OneDrive - Apex Systems\Desktop\IA Prompts\ManualToSDET\ChsarpProjects\ProjectLoopBranching\bin\Debug\net10.0\ProjectLoopBranching.deps.json
+C:\Users\fpantoja\OneDrive - Apex Systems\Desktop\IA Prompts\ManualToSDET\ChsarpProjects\ProjectLoopBranching\bin\Debug\net10.0\ProjectLoopBranching.runtimeconfig.json
+C:\Users\fpantoja\OneDrive - Apex Systems\Desktop\IA Prompts\ManualToSDET\ChsarpProjects\ProjectLoopBranching\bin\Debug\net10.0\ProjectLoopBranching.dll
+C:\Users\fpantoja\OneDrive - Apex Systems\Desktop\IA Prompts\ManualToSDET\ChsarpProjects\ProjectLoopBranching\bin\Debug\net10.0\ProjectLoopBranching.pdb
+C:\Users\fpantoja\OneDrive - Apex Systems\Desktop\IA Prompts\ManualToSDET\ChsarpProjects\ProjectLoopBranching\obj\Debug\net10.0\ProjectLoopBranching.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fpantoja\OneDrive - Apex Systems\Desktop\IA Prompts\ManualToSDET\ChsarpProjects\ProjectLoopBranching\obj\Debug\net10.0\ProjectLoopBranching.AssemblyInfoInputs.cache
+C:\Users\fpantoja\OneDrive - Apex Systems\Desktop\IA Prompts\ManualToSDET\ChsarpProjects\ProjectLoopBranching\obj\Debug\net10.0\ProjectLoopBranching.AssemblyInfo.cs
+C:\Users\fpantoja\OneDrive - Apex Systems\Desktop\IA Prompts\ManualToSDET\ChsarpProjects\ProjectLoopBranching\obj\Debug\net10.0\ProjectLoopBranching.csproj.CoreCompileInputs.cache
+C:\Users\fpantoja\OneDrive - Apex Systems\Desktop\IA Prompts\ManualToSDET\ChsarpProjects\ProjectLoopBranching\obj\Debug\net10.0\ProjectLoopBranching.dll
+C:\Users\fpantoja\OneDrive - Apex Systems\Desktop\IA Prompts\ManualToSDET\ChsarpProjects\ProjectLoopBranching\obj\Debug\net10.0\refint\ProjectLoopBranching.dll
+C:\Users\fpantoja\OneDrive - Apex Systems\Desktop\IA Prompts\ManualToSDET\ChsarpProjects\ProjectLoopBranching\obj\Debug\net10.0\ProjectLoopBranching.pdb
+C:\Users\fpantoja\OneDrive - Apex Systems\Desktop\IA Prompts\ManualToSDET\ChsarpProjects\ProjectLoopBranching\obj\Debug\net10.0\ProjectLoopBranching.genruntimeconfig.cache
+C:\Users\fpantoja\OneDrive - Apex Systems\Desktop\IA Prompts\ManualToSDET\ChsarpProjects\ProjectLoopBranching\obj\Debug\net10.0\ref\ProjectLoopBranching.dll

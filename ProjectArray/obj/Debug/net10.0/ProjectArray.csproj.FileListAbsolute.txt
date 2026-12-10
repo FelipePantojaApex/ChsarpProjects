@@ -1,0 +1,14 @@
+C:\Users\fpantoja\OneDrive - Apex Systems\Desktop\IA Prompts\ManualToSDET\ChsarpProjects\ProjectArray\bin\Debug\net10.0\ProjectArray.exe
+C:\Users\fpantoja\OneDrive - Apex Systems\Desktop\IA Prompts\ManualToSDET\ChsarpProjects\ProjectArray\bin\Debug\net10.0\ProjectArray.deps.json
+C:\Users\fpantoja\OneDrive - Apex Systems\Desktop\IA Prompts\ManualToSDET\ChsarpProjects\ProjectArray\bin\Debug\net10.0\ProjectArray.runtimeconfig.json
+C:\Users\fpantoja\OneDrive - Apex Systems\Desktop\IA Prompts\ManualToSDET\ChsarpProjects\ProjectArray\bin\Debug\net10.0\ProjectArray.dll
+C:\Users\fpantoja\OneDrive - Apex Systems\Desktop\IA Prompts\ManualToSDET\ChsarpProjects\ProjectArray\bin\Debug\net10.0\ProjectArray.pdb
+C:\Users\fpantoja\OneDrive - Apex Systems\Desktop\IA Prompts\ManualToSDET\ChsarpProjects\ProjectArray\obj\Debug\net10.0\ProjectArray.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fpantoja\OneDrive - Apex Systems\Desktop\IA Prompts\ManualToSDET\ChsarpProjects\ProjectArray\obj\Debug\net10.0\ProjectArray.AssemblyInfoInputs.cache
+C:\Users\fpantoja\OneDrive - Apex Systems\Desktop\IA Prompts\ManualToSDET\ChsarpProjects\ProjectArray\obj\Debug\net10.0\ProjectArray.AssemblyInfo.cs
+C:\Users\fpantoja\OneDrive - Apex Systems\Desktop\IA Prompts\ManualToSDET\ChsarpProjects\ProjectArray\obj\Debug\net10.0\ProjectArray.csproj.CoreCompileInputs.cache
+C:\Users\fpantoja\OneDrive - Apex Systems\Desktop\IA Prompts\ManualToSDET\ChsarpProjects\ProjectArray\obj\Debug\net10.0\ProjectArray.dll
+C:\Users\fpantoja\OneDrive - Apex Systems\Desktop\IA Prompts\ManualToSDET\ChsarpProjects\ProjectArray\obj\Debug\net10.0\refint\ProjectArray.dll
+C:\Users\fpantoja\OneDrive - Apex Systems\Desktop\IA Prompts\ManualToSDET\ChsarpProjects\ProjectArray\obj\Debug\net10.0\ProjectArray.pdb
+C:\Users\fpantoja\OneDrive - Apex Systems\Desktop\IA Prompts\ManualToSDET\ChsarpProjects\ProjectArray\obj\Debug\net10.0\ProjectArray.genruntimeconfig.cache
+C:\Users\fpantoja\OneDrive - Apex Systems\Desktop\IA Prompts\ManualToSDET\ChsarpProjects\ProjectArray\obj\Debug\net10.0\ref\ProjectArray.dll
