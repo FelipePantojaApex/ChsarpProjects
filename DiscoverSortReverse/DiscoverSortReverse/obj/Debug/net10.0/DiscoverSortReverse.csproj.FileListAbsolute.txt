@@ -1,0 +1,17 @@
+C:\Users\fpantoja\source\repos\DiscoverSortReverse\DiscoverSortReverse\bin\Debug\net10.0\DiscoverSortReverse.exe
+C:\Users\fpantoja\source\repos\DiscoverSortReverse\DiscoverSortReverse\bin\Debug\net10.0\DiscoverSortReverse.deps.json
+C:\Users\fpantoja\source\repos\DiscoverSortReverse\DiscoverSortReverse\bin\Debug\net10.0\DiscoverSortReverse.runtimeconfig.json
+C:\Users\fpantoja\source\repos\DiscoverSortReverse\DiscoverSortReverse\bin\Debug\net10.0\DiscoverSortReverse.runtimeconfig.dev.json
+C:\Users\fpantoja\source\repos\DiscoverSortReverse\DiscoverSortReverse\bin\Debug\net10.0\DiscoverSortReverse.dll
+C:\Users\fpantoja\source\repos\DiscoverSortReverse\DiscoverSortReverse\bin\Debug\net10.0\DiscoverSortReverse.pdb
+C:\Users\fpantoja\source\repos\DiscoverSortReverse\DiscoverSortReverse\obj\Debug\net10.0\DiscoverSortReverse.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fpantoja\source\repos\DiscoverSortReverse\DiscoverSortReverse\obj\Debug\net10.0\DiscoverSortReverse.AssemblyInfoInputs.cache
+C:\Users\fpantoja\source\repos\DiscoverSortReverse\DiscoverSortReverse\obj\Debug\net10.0\DiscoverSortReverse.AssemblyInfo.cs
+C:\Users\fpantoja\source\repos\DiscoverSortReverse\DiscoverSortReverse\obj\Debug\net10.0\DiscoverSortReverse.csproj.CoreCompileInputs.cache
+C:\Users\fpantoja\source\repos\DiscoverSortReverse\DiscoverSortReverse\obj\Debug\net10.0\DiscoverSortReverse.sourcelink.json
+C:\Users\fpantoja\source\repos\DiscoverSortReverse\DiscoverSortReverse\obj\Debug\net10.0\DiscoverSortReverse.dll
+C:\Users\fpantoja\source\repos\DiscoverSortReverse\DiscoverSortReverse\obj\Debug\net10.0\refint\DiscoverSortReverse.dll
+C:\Users\fpantoja\source\repos\DiscoverSortReverse\DiscoverSortReverse\obj\Debug\net10.0\DiscoverSortReverse.pdb
+C:\Users\fpantoja\source\repos\DiscoverSortReverse\DiscoverSortReverse\obj\Debug\net10.0\DiscoverSortReverse.genruntimeconfig.cache
+C:\Users\fpantoja\source\repos\DiscoverSortReverse\DiscoverSortReverse\obj\Debug\net10.0\ref\DiscoverSortReverse.dll
+C:\Users\fpantoja\source\repos\DiscoverSortReverse\DiscoverSortReverse\obj\Debug\net10.0\Discover.5CB1FD77.Up2Date

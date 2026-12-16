@@ -1,0 +1,17 @@
+C:\Users\fpantoja\source\repos\ProyectoMathTest\ProyectoMathTest\bin\Debug\net10.0\ProyectoMathTest.exe
+C:\Users\fpantoja\source\repos\ProyectoMathTest\ProyectoMathTest\bin\Debug\net10.0\ProyectoMathTest.deps.json
+C:\Users\fpantoja\source\repos\ProyectoMathTest\ProyectoMathTest\bin\Debug\net10.0\ProyectoMathTest.runtimeconfig.json
+C:\Users\fpantoja\source\repos\ProyectoMathTest\ProyectoMathTest\bin\Debug\net10.0\ProyectoMathTest.runtimeconfig.dev.json
+C:\Users\fpantoja\source\repos\ProyectoMathTest\ProyectoMathTest\bin\Debug\net10.0\ProyectoMathTest.dll
+C:\Users\fpantoja\source\repos\ProyectoMathTest\ProyectoMathTest\bin\Debug\net10.0\ProyectoMathTest.pdb
+C:\Users\fpantoja\source\repos\ProyectoMathTest\ProyectoMathTest\obj\Debug\net10.0\ProyectoMathTest.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fpantoja\source\repos\ProyectoMathTest\ProyectoMathTest\obj\Debug\net10.0\ProyectoMathTest.AssemblyInfoInputs.cache
+C:\Users\fpantoja\source\repos\ProyectoMathTest\ProyectoMathTest\obj\Debug\net10.0\ProyectoMathTest.AssemblyInfo.cs
+C:\Users\fpantoja\source\repos\ProyectoMathTest\ProyectoMathTest\obj\Debug\net10.0\ProyectoMathTest.csproj.CoreCompileInputs.cache
+C:\Users\fpantoja\source\repos\ProyectoMathTest\ProyectoMathTest\obj\Debug\net10.0\ProyectoMathTest.sourcelink.json
+C:\Users\fpantoja\source\repos\ProyectoMathTest\ProyectoMathTest\obj\Debug\net10.0\ProyectoMathTest.dll
+C:\Users\fpantoja\source\repos\ProyectoMathTest\ProyectoMathTest\obj\Debug\net10.0\refint\ProyectoMathTest.dll
+C:\Users\fpantoja\source\repos\ProyectoMathTest\ProyectoMathTest\obj\Debug\net10.0\ProyectoMathTest.pdb
+C:\Users\fpantoja\source\repos\ProyectoMathTest\ProyectoMathTest\obj\Debug\net10.0\ProyectoMathTest.genruntimeconfig.cache
+C:\Users\fpantoja\source\repos\ProyectoMathTest\ProyectoMathTest\obj\Debug\net10.0\ref\ProyectoMathTest.dll
+C:\Users\fpantoja\source\repos\ProyectoMathTest\ProyectoMathTest\obj\Debug\net10.0\Proyecto.F46CE417.Up2Date

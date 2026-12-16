@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ProyectoMathTest")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c44869474e2e06b0ef607ac346019341a77fc7a7")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+362a2e35cef9bfbc8ad844b6ebb014da318cc04e")]
 [assembly: System.Reflection.AssemblyProductAttribute("ProyectoMathTest")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ProyectoMathTest")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

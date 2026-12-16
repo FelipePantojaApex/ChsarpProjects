@@ -1,0 +1,17 @@
+C:\Users\fpantoja\source\repos\ExerciseMathOperations\ExerciseMathOperations\bin\Debug\net10.0\ExerciseMathOperations.exe
+C:\Users\fpantoja\source\repos\ExerciseMathOperations\ExerciseMathOperations\bin\Debug\net10.0\ExerciseMathOperations.deps.json
+C:\Users\fpantoja\source\repos\ExerciseMathOperations\ExerciseMathOperations\bin\Debug\net10.0\ExerciseMathOperations.runtimeconfig.json
+C:\Users\fpantoja\source\repos\ExerciseMathOperations\ExerciseMathOperations\bin\Debug\net10.0\ExerciseMathOperations.runtimeconfig.dev.json
+C:\Users\fpantoja\source\repos\ExerciseMathOperations\ExerciseMathOperations\bin\Debug\net10.0\ExerciseMathOperations.dll
+C:\Users\fpantoja\source\repos\ExerciseMathOperations\ExerciseMathOperations\bin\Debug\net10.0\ExerciseMathOperations.pdb
+C:\Users\fpantoja\source\repos\ExerciseMathOperations\ExerciseMathOperations\obj\Debug\net10.0\ExerciseMathOperations.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fpantoja\source\repos\ExerciseMathOperations\ExerciseMathOperations\obj\Debug\net10.0\ExerciseMathOperations.AssemblyInfoInputs.cache
+C:\Users\fpantoja\source\repos\ExerciseMathOperations\ExerciseMathOperations\obj\Debug\net10.0\ExerciseMathOperations.AssemblyInfo.cs
+C:\Users\fpantoja\source\repos\ExerciseMathOperations\ExerciseMathOperations\obj\Debug\net10.0\ExerciseMathOperations.csproj.CoreCompileInputs.cache
+C:\Users\fpantoja\source\repos\ExerciseMathOperations\ExerciseMathOperations\obj\Debug\net10.0\ExerciseMathOperations.sourcelink.json
+C:\Users\fpantoja\source\repos\ExerciseMathOperations\ExerciseMathOperations\obj\Debug\net10.0\ExerciseMathOperations.dll
+C:\Users\fpantoja\source\repos\ExerciseMathOperations\ExerciseMathOperations\obj\Debug\net10.0\refint\ExerciseMathOperations.dll
+C:\Users\fpantoja\source\repos\ExerciseMathOperations\ExerciseMathOperations\obj\Debug\net10.0\ExerciseMathOperations.pdb
+C:\Users\fpantoja\source\repos\ExerciseMathOperations\ExerciseMathOperations\obj\Debug\net10.0\ExerciseMathOperations.genruntimeconfig.cache
+C:\Users\fpantoja\source\repos\ExerciseMathOperations\ExerciseMathOperations\obj\Debug\net10.0\ref\ExerciseMathOperations.dll
+C:\Users\fpantoja\source\repos\ExerciseMathOperations\ExerciseMathOperations\obj\Debug\net10.0\Exercise.FF251898.Up2Date
