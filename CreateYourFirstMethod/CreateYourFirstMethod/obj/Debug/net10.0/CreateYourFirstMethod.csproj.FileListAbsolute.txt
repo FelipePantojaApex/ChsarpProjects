@@ -1,0 +1,17 @@
+C:\Users\fpantoja\source\repos\CreateYourFirstMethod\CreateYourFirstMethod\obj\Debug\net10.0\CreateYourFirstMethod.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fpantoja\source\repos\CreateYourFirstMethod\CreateYourFirstMethod\obj\Debug\net10.0\CreateYourFirstMethod.AssemblyInfoInputs.cache
+C:\Users\fpantoja\source\repos\CreateYourFirstMethod\CreateYourFirstMethod\obj\Debug\net10.0\CreateYourFirstMethod.AssemblyInfo.cs
+C:\Users\fpantoja\source\repos\CreateYourFirstMethod\CreateYourFirstMethod\obj\Debug\net10.0\CreateYourFirstMethod.csproj.CoreCompileInputs.cache
+C:\Users\fpantoja\source\repos\CreateYourFirstMethod\CreateYourFirstMethod\obj\Debug\net10.0\CreateYourFirstMethod.sourcelink.json
+C:\Users\fpantoja\source\repos\CreateYourFirstMethod\CreateYourFirstMethod\bin\Debug\net10.0\CreateYourFirstMethod.exe
+C:\Users\fpantoja\source\repos\CreateYourFirstMethod\CreateYourFirstMethod\bin\Debug\net10.0\CreateYourFirstMethod.deps.json
+C:\Users\fpantoja\source\repos\CreateYourFirstMethod\CreateYourFirstMethod\bin\Debug\net10.0\CreateYourFirstMethod.runtimeconfig.json
+C:\Users\fpantoja\source\repos\CreateYourFirstMethod\CreateYourFirstMethod\bin\Debug\net10.0\CreateYourFirstMethod.runtimeconfig.dev.json
+C:\Users\fpantoja\source\repos\CreateYourFirstMethod\CreateYourFirstMethod\bin\Debug\net10.0\CreateYourFirstMethod.dll
+C:\Users\fpantoja\source\repos\CreateYourFirstMethod\CreateYourFirstMethod\bin\Debug\net10.0\CreateYourFirstMethod.pdb
+C:\Users\fpantoja\source\repos\CreateYourFirstMethod\CreateYourFirstMethod\obj\Debug\net10.0\CreateYourFirstMethod.dll
+C:\Users\fpantoja\source\repos\CreateYourFirstMethod\CreateYourFirstMethod\obj\Debug\net10.0\refint\CreateYourFirstMethod.dll
+C:\Users\fpantoja\source\repos\CreateYourFirstMethod\CreateYourFirstMethod\obj\Debug\net10.0\CreateYourFirstMethod.pdb
+C:\Users\fpantoja\source\repos\CreateYourFirstMethod\CreateYourFirstMethod\obj\Debug\net10.0\CreateYourFirstMethod.genruntimeconfig.cache
+C:\Users\fpantoja\source\repos\CreateYourFirstMethod\CreateYourFirstMethod\obj\Debug\net10.0\ref\CreateYourFirstMethod.dll
+C:\Users\fpantoja\source\repos\CreateYourFirstMethod\CreateYourFirstMethod\obj\Debug\net10.0\CreateYo.48EBD4DE.Up2Date
