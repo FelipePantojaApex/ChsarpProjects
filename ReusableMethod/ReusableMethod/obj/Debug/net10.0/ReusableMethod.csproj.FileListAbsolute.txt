@@ -1,0 +1,17 @@
+C:\Users\fpantoja\source\repos\ReusableMethod\ReusableMethod\bin\Debug\net10.0\ReusableMethod.exe
+C:\Users\fpantoja\source\repos\ReusableMethod\ReusableMethod\bin\Debug\net10.0\ReusableMethod.deps.json
+C:\Users\fpantoja\source\repos\ReusableMethod\ReusableMethod\bin\Debug\net10.0\ReusableMethod.runtimeconfig.json
+C:\Users\fpantoja\source\repos\ReusableMethod\ReusableMethod\bin\Debug\net10.0\ReusableMethod.runtimeconfig.dev.json
+C:\Users\fpantoja\source\repos\ReusableMethod\ReusableMethod\bin\Debug\net10.0\ReusableMethod.dll
+C:\Users\fpantoja\source\repos\ReusableMethod\ReusableMethod\bin\Debug\net10.0\ReusableMethod.pdb
+C:\Users\fpantoja\source\repos\ReusableMethod\ReusableMethod\obj\Debug\net10.0\ReusableMethod.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fpantoja\source\repos\ReusableMethod\ReusableMethod\obj\Debug\net10.0\ReusableMethod.AssemblyInfoInputs.cache
+C:\Users\fpantoja\source\repos\ReusableMethod\ReusableMethod\obj\Debug\net10.0\ReusableMethod.AssemblyInfo.cs
+C:\Users\fpantoja\source\repos\ReusableMethod\ReusableMethod\obj\Debug\net10.0\ReusableMethod.csproj.CoreCompileInputs.cache
+C:\Users\fpantoja\source\repos\ReusableMethod\ReusableMethod\obj\Debug\net10.0\ReusableMethod.sourcelink.json
+C:\Users\fpantoja\source\repos\ReusableMethod\ReusableMethod\obj\Debug\net10.0\ReusableMethod.dll
+C:\Users\fpantoja\source\repos\ReusableMethod\ReusableMethod\obj\Debug\net10.0\refint\ReusableMethod.dll
+C:\Users\fpantoja\source\repos\ReusableMethod\ReusableMethod\obj\Debug\net10.0\ReusableMethod.pdb
+C:\Users\fpantoja\source\repos\ReusableMethod\ReusableMethod\obj\Debug\net10.0\ReusableMethod.genruntimeconfig.cache
+C:\Users\fpantoja\source\repos\ReusableMethod\ReusableMethod\obj\Debug\net10.0\ref\ReusableMethod.dll
+C:\Users\fpantoja\source\repos\ReusableMethod\ReusableMethod\obj\Debug\net10.0\Reusable.FA55FCA9.Up2Date

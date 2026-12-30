@@ -1,0 +1,17 @@
+C:\Users\fpantoja\source\repos\DebuggingHandling\DebuggingHandling\bin\Debug\net10.0\DebuggingHandling.exe
+C:\Users\fpantoja\source\repos\DebuggingHandling\DebuggingHandling\bin\Debug\net10.0\DebuggingHandling.deps.json
+C:\Users\fpantoja\source\repos\DebuggingHandling\DebuggingHandling\bin\Debug\net10.0\DebuggingHandling.runtimeconfig.json
+C:\Users\fpantoja\source\repos\DebuggingHandling\DebuggingHandling\bin\Debug\net10.0\DebuggingHandling.runtimeconfig.dev.json
+C:\Users\fpantoja\source\repos\DebuggingHandling\DebuggingHandling\bin\Debug\net10.0\DebuggingHandling.dll
+C:\Users\fpantoja\source\repos\DebuggingHandling\DebuggingHandling\bin\Debug\net10.0\DebuggingHandling.pdb
+C:\Users\fpantoja\source\repos\DebuggingHandling\DebuggingHandling\obj\Debug\net10.0\DebuggingHandling.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fpantoja\source\repos\DebuggingHandling\DebuggingHandling\obj\Debug\net10.0\DebuggingHandling.AssemblyInfoInputs.cache
+C:\Users\fpantoja\source\repos\DebuggingHandling\DebuggingHandling\obj\Debug\net10.0\DebuggingHandling.AssemblyInfo.cs
+C:\Users\fpantoja\source\repos\DebuggingHandling\DebuggingHandling\obj\Debug\net10.0\DebuggingHandling.csproj.CoreCompileInputs.cache
+C:\Users\fpantoja\source\repos\DebuggingHandling\DebuggingHandling\obj\Debug\net10.0\DebuggingHandling.sourcelink.json
+C:\Users\fpantoja\source\repos\DebuggingHandling\DebuggingHandling\obj\Debug\net10.0\DebuggingHandling.dll
+C:\Users\fpantoja\source\repos\DebuggingHandling\DebuggingHandling\obj\Debug\net10.0\refint\DebuggingHandling.dll
+C:\Users\fpantoja\source\repos\DebuggingHandling\DebuggingHandling\obj\Debug\net10.0\DebuggingHandling.pdb
+C:\Users\fpantoja\source\repos\DebuggingHandling\DebuggingHandling\obj\Debug\net10.0\DebuggingHandling.genruntimeconfig.cache
+C:\Users\fpantoja\source\repos\DebuggingHandling\DebuggingHandling\obj\Debug\net10.0\ref\DebuggingHandling.dll
+C:\Users\fpantoja\source\repos\DebuggingHandling\DebuggingHandling\obj\Debug\net10.0\Debuggin.3528E77E.Up2Date

@@ -1,0 +1,17 @@
+C:\Users\fpantoja\source\repos\DebbugginHndling2\DebbugginHndling2\bin\Debug\net10.0\DebbugginHndling2.exe
+C:\Users\fpantoja\source\repos\DebbugginHndling2\DebbugginHndling2\bin\Debug\net10.0\DebbugginHndling2.deps.json
+C:\Users\fpantoja\source\repos\DebbugginHndling2\DebbugginHndling2\bin\Debug\net10.0\DebbugginHndling2.runtimeconfig.json
+C:\Users\fpantoja\source\repos\DebbugginHndling2\DebbugginHndling2\bin\Debug\net10.0\DebbugginHndling2.runtimeconfig.dev.json
+C:\Users\fpantoja\source\repos\DebbugginHndling2\DebbugginHndling2\bin\Debug\net10.0\DebbugginHndling2.dll
+C:\Users\fpantoja\source\repos\DebbugginHndling2\DebbugginHndling2\bin\Debug\net10.0\DebbugginHndling2.pdb
+C:\Users\fpantoja\source\repos\DebbugginHndling2\DebbugginHndling2\obj\Debug\net10.0\DebbugginHndling2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fpantoja\source\repos\DebbugginHndling2\DebbugginHndling2\obj\Debug\net10.0\DebbugginHndling2.AssemblyInfoInputs.cache
+C:\Users\fpantoja\source\repos\DebbugginHndling2\DebbugginHndling2\obj\Debug\net10.0\DebbugginHndling2.AssemblyInfo.cs
+C:\Users\fpantoja\source\repos\DebbugginHndling2\DebbugginHndling2\obj\Debug\net10.0\DebbugginHndling2.csproj.CoreCompileInputs.cache
+C:\Users\fpantoja\source\repos\DebbugginHndling2\DebbugginHndling2\obj\Debug\net10.0\DebbugginHndling2.sourcelink.json
+C:\Users\fpantoja\source\repos\DebbugginHndling2\DebbugginHndling2\obj\Debug\net10.0\DebbugginHndling2.dll
+C:\Users\fpantoja\source\repos\DebbugginHndling2\DebbugginHndling2\obj\Debug\net10.0\refint\DebbugginHndling2.dll
+C:\Users\fpantoja\source\repos\DebbugginHndling2\DebbugginHndling2\obj\Debug\net10.0\DebbugginHndling2.pdb
+C:\Users\fpantoja\source\repos\DebbugginHndling2\DebbugginHndling2\obj\Debug\net10.0\DebbugginHndling2.genruntimeconfig.cache
+C:\Users\fpantoja\source\repos\DebbugginHndling2\DebbugginHndling2\obj\Debug\net10.0\ref\DebbugginHndling2.dll
+C:\Users\fpantoja\source\repos\DebbugginHndling2\DebbugginHndling2\obj\Debug\net10.0\Debbuggi.ACDFB631.Up2Date

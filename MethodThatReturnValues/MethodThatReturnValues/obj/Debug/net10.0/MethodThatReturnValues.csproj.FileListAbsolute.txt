@@ -1,0 +1,17 @@
+C:\Users\fpantoja\source\repos\MethodThatReturnValues\MethodThatReturnValues\bin\Debug\net10.0\MethodThatReturnValues.exe
+C:\Users\fpantoja\source\repos\MethodThatReturnValues\MethodThatReturnValues\bin\Debug\net10.0\MethodThatReturnValues.deps.json
+C:\Users\fpantoja\source\repos\MethodThatReturnValues\MethodThatReturnValues\bin\Debug\net10.0\MethodThatReturnValues.runtimeconfig.json
+C:\Users\fpantoja\source\repos\MethodThatReturnValues\MethodThatReturnValues\bin\Debug\net10.0\MethodThatReturnValues.runtimeconfig.dev.json
+C:\Users\fpantoja\source\repos\MethodThatReturnValues\MethodThatReturnValues\bin\Debug\net10.0\MethodThatReturnValues.dll
+C:\Users\fpantoja\source\repos\MethodThatReturnValues\MethodThatReturnValues\bin\Debug\net10.0\MethodThatReturnValues.pdb
+C:\Users\fpantoja\source\repos\MethodThatReturnValues\MethodThatReturnValues\obj\Debug\net10.0\MethodThatReturnValues.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fpantoja\source\repos\MethodThatReturnValues\MethodThatReturnValues\obj\Debug\net10.0\MethodThatReturnValues.AssemblyInfoInputs.cache
+C:\Users\fpantoja\source\repos\MethodThatReturnValues\MethodThatReturnValues\obj\Debug\net10.0\MethodThatReturnValues.AssemblyInfo.cs
+C:\Users\fpantoja\source\repos\MethodThatReturnValues\MethodThatReturnValues\obj\Debug\net10.0\MethodThatReturnValues.csproj.CoreCompileInputs.cache
+C:\Users\fpantoja\source\repos\MethodThatReturnValues\MethodThatReturnValues\obj\Debug\net10.0\MethodThatReturnValues.sourcelink.json
+C:\Users\fpantoja\source\repos\MethodThatReturnValues\MethodThatReturnValues\obj\Debug\net10.0\MethodThatReturnValues.dll
+C:\Users\fpantoja\source\repos\MethodThatReturnValues\MethodThatReturnValues\obj\Debug\net10.0\refint\MethodThatReturnValues.dll
+C:\Users\fpantoja\source\repos\MethodThatReturnValues\MethodThatReturnValues\obj\Debug\net10.0\MethodThatReturnValues.pdb
+C:\Users\fpantoja\source\repos\MethodThatReturnValues\MethodThatReturnValues\obj\Debug\net10.0\MethodThatReturnValues.genruntimeconfig.cache
+C:\Users\fpantoja\source\repos\MethodThatReturnValues\MethodThatReturnValues\obj\Debug\net10.0\ref\MethodThatReturnValues.dll
+C:\Users\fpantoja\source\repos\MethodThatReturnValues\MethodThatReturnValues\obj\Debug\net10.0\MethodTh.C598958F.Up2Date

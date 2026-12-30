@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ReusableMethod")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+90e5f589b5f172d1ae2b4a20c6d67d4ab0b7657f")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9a9fe093e5a2fa981743bb6a22222c281387043a")]
 [assembly: System.Reflection.AssemblyProductAttribute("ReusableMethod")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ReusableMethod")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -1,0 +1,17 @@
+C:\Users\fpantoja\source\repos\MethodsWithParameters\MethodsWithParameters\bin\Debug\net10.0\MethodsWithParameters.exe
+C:\Users\fpantoja\source\repos\MethodsWithParameters\MethodsWithParameters\bin\Debug\net10.0\MethodsWithParameters.deps.json
+C:\Users\fpantoja\source\repos\MethodsWithParameters\MethodsWithParameters\bin\Debug\net10.0\MethodsWithParameters.runtimeconfig.json
+C:\Users\fpantoja\source\repos\MethodsWithParameters\MethodsWithParameters\bin\Debug\net10.0\MethodsWithParameters.runtimeconfig.dev.json
+C:\Users\fpantoja\source\repos\MethodsWithParameters\MethodsWithParameters\bin\Debug\net10.0\MethodsWithParameters.dll
+C:\Users\fpantoja\source\repos\MethodsWithParameters\MethodsWithParameters\bin\Debug\net10.0\MethodsWithParameters.pdb
+C:\Users\fpantoja\source\repos\MethodsWithParameters\MethodsWithParameters\obj\Debug\net10.0\MethodsWithParameters.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fpantoja\source\repos\MethodsWithParameters\MethodsWithParameters\obj\Debug\net10.0\MethodsWithParameters.AssemblyInfoInputs.cache
+C:\Users\fpantoja\source\repos\MethodsWithParameters\MethodsWithParameters\obj\Debug\net10.0\MethodsWithParameters.AssemblyInfo.cs
+C:\Users\fpantoja\source\repos\MethodsWithParameters\MethodsWithParameters\obj\Debug\net10.0\MethodsWithParameters.csproj.CoreCompileInputs.cache
+C:\Users\fpantoja\source\repos\MethodsWithParameters\MethodsWithParameters\obj\Debug\net10.0\MethodsWithParameters.sourcelink.json
+C:\Users\fpantoja\source\repos\MethodsWithParameters\MethodsWithParameters\obj\Debug\net10.0\MethodsWithParameters.dll
+C:\Users\fpantoja\source\repos\MethodsWithParameters\MethodsWithParameters\obj\Debug\net10.0\refint\MethodsWithParameters.dll
+C:\Users\fpantoja\source\repos\MethodsWithParameters\MethodsWithParameters\obj\Debug\net10.0\MethodsWithParameters.pdb
+C:\Users\fpantoja\source\repos\MethodsWithParameters\MethodsWithParameters\obj\Debug\net10.0\MethodsWithParameters.genruntimeconfig.cache
+C:\Users\fpantoja\source\repos\MethodsWithParameters\MethodsWithParameters\obj\Debug\net10.0\ref\MethodsWithParameters.dll
+C:\Users\fpantoja\source\repos\MethodsWithParameters\MethodsWithParameters\obj\Debug\net10.0\MethodsW.FD9FD444.Up2Date
