@@ -1,0 +1,17 @@
+C:\Users\fpantoja\source\repos\PolymorphismApp\PolymorphismApp\bin\Debug\net11.0\PolymorphismApp.exe
+C:\Users\fpantoja\source\repos\PolymorphismApp\PolymorphismApp\bin\Debug\net11.0\PolymorphismApp.deps.json
+C:\Users\fpantoja\source\repos\PolymorphismApp\PolymorphismApp\bin\Debug\net11.0\PolymorphismApp.runtimeconfig.json
+C:\Users\fpantoja\source\repos\PolymorphismApp\PolymorphismApp\bin\Debug\net11.0\PolymorphismApp.runtimeconfig.dev.json
+C:\Users\fpantoja\source\repos\PolymorphismApp\PolymorphismApp\bin\Debug\net11.0\PolymorphismApp.dll
+C:\Users\fpantoja\source\repos\PolymorphismApp\PolymorphismApp\bin\Debug\net11.0\PolymorphismApp.pdb
+C:\Users\fpantoja\source\repos\PolymorphismApp\PolymorphismApp\obj\Debug\net11.0\PolymorphismApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fpantoja\source\repos\PolymorphismApp\PolymorphismApp\obj\Debug\net11.0\PolymorphismApp.AssemblyInfoInputs.cache
+C:\Users\fpantoja\source\repos\PolymorphismApp\PolymorphismApp\obj\Debug\net11.0\PolymorphismApp.AssemblyInfo.cs
+C:\Users\fpantoja\source\repos\PolymorphismApp\PolymorphismApp\obj\Debug\net11.0\PolymorphismApp.csproj.CoreCompileInputs.cache
+C:\Users\fpantoja\source\repos\PolymorphismApp\PolymorphismApp\obj\Debug\net11.0\PolymorphismApp.sourcelink.json
+C:\Users\fpantoja\source\repos\PolymorphismApp\PolymorphismApp\obj\Debug\net11.0\PolymorphismApp.dll
+C:\Users\fpantoja\source\repos\PolymorphismApp\PolymorphismApp\obj\Debug\net11.0\refint\PolymorphismApp.dll
+C:\Users\fpantoja\source\repos\PolymorphismApp\PolymorphismApp\obj\Debug\net11.0\PolymorphismApp.pdb
+C:\Users\fpantoja\source\repos\PolymorphismApp\PolymorphismApp\obj\Debug\net11.0\PolymorphismApp.genruntimeconfig.cache
+C:\Users\fpantoja\source\repos\PolymorphismApp\PolymorphismApp\obj\Debug\net11.0\ref\PolymorphismApp.dll
+C:\Users\fpantoja\source\repos\PolymorphismApp\PolymorphismApp\obj\Debug\net11.0\Polymorp.E6ED96E4.Up2Date

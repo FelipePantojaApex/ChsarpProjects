@@ -1,0 +1,94 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\fpantoja\\source\\repos\\InheritanceApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{14B691EA-001D-489F-813D-05C222C1CFAD}|InheritanceApp\\InheritanceApp.csproj|c:\\users\\fpantoja\\source\\repos\\inheritanceapp\\inheritanceapp\\fictionbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14B691EA-001D-489F-813D-05C222C1CFAD}|InheritanceApp\\InheritanceApp.csproj|solutionrelative:inheritanceapp\\fictionbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14B691EA-001D-489F-813D-05C222C1CFAD}|InheritanceApp\\InheritanceApp.csproj|c:\\users\\fpantoja\\source\\repos\\inheritanceapp\\inheritanceapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14B691EA-001D-489F-813D-05C222C1CFAD}|InheritanceApp\\InheritanceApp.csproj|solutionrelative:inheritanceapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14B691EA-001D-489F-813D-05C222C1CFAD}|InheritanceApp\\InheritanceApp.csproj|c:\\users\\fpantoja\\source\\repos\\inheritanceapp\\inheritanceapp\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14B691EA-001D-489F-813D-05C222C1CFAD}|InheritanceApp\\InheritanceApp.csproj|solutionrelative:inheritanceapp\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d455e273-1acb-491f-b5c9-760a99044cf9}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FictionBook.cs",
+              "DocumentMoniker": "C:\\Users\\fpantoja\\source\\repos\\InheritanceApp\\InheritanceApp\\FictionBook.cs",
+              "RelativeDocumentMoniker": "InheritanceApp\\FictionBook.cs",
+              "ToolTip": "C:\\Users\\fpantoja\\source\\repos\\InheritanceApp\\InheritanceApp\\FictionBook.cs",
+              "RelativeToolTip": "InheritanceApp\\FictionBook.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-31T18:45:40.173Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Book.cs",
+              "DocumentMoniker": "C:\\Users\\fpantoja\\source\\repos\\InheritanceApp\\InheritanceApp\\Book.cs",
+              "RelativeDocumentMoniker": "InheritanceApp\\Book.cs",
+              "ToolTip": "C:\\Users\\fpantoja\\source\\repos\\InheritanceApp\\InheritanceApp\\Book.cs",
+              "RelativeToolTip": "InheritanceApp\\Book.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA1wB4AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-31T18:44:34.072Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\fpantoja\\source\\repos\\InheritanceApp\\InheritanceApp\\Program.cs",
+              "RelativeDocumentMoniker": "InheritanceApp\\Program.cs",
+              "ToolTip": "C:\\Users\\fpantoja\\source\\repos\\InheritanceApp\\InheritanceApp\\Program.cs",
+              "RelativeToolTip": "InheritanceApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-31T18:44:06.344Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

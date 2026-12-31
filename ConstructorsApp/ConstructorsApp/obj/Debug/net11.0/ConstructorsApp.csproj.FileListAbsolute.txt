@@ -1,0 +1,17 @@
+C:\Users\fpantoja\source\repos\ConstructorsApp\ConstructorsApp\bin\Debug\net11.0\ConstructorsApp.exe
+C:\Users\fpantoja\source\repos\ConstructorsApp\ConstructorsApp\bin\Debug\net11.0\ConstructorsApp.deps.json
+C:\Users\fpantoja\source\repos\ConstructorsApp\ConstructorsApp\bin\Debug\net11.0\ConstructorsApp.runtimeconfig.json
+C:\Users\fpantoja\source\repos\ConstructorsApp\ConstructorsApp\bin\Debug\net11.0\ConstructorsApp.runtimeconfig.dev.json
+C:\Users\fpantoja\source\repos\ConstructorsApp\ConstructorsApp\bin\Debug\net11.0\ConstructorsApp.dll
+C:\Users\fpantoja\source\repos\ConstructorsApp\ConstructorsApp\bin\Debug\net11.0\ConstructorsApp.pdb
+C:\Users\fpantoja\source\repos\ConstructorsApp\ConstructorsApp\obj\Debug\net11.0\ConstructorsApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fpantoja\source\repos\ConstructorsApp\ConstructorsApp\obj\Debug\net11.0\ConstructorsApp.AssemblyInfoInputs.cache
+C:\Users\fpantoja\source\repos\ConstructorsApp\ConstructorsApp\obj\Debug\net11.0\ConstructorsApp.AssemblyInfo.cs
+C:\Users\fpantoja\source\repos\ConstructorsApp\ConstructorsApp\obj\Debug\net11.0\ConstructorsApp.csproj.CoreCompileInputs.cache
+C:\Users\fpantoja\source\repos\ConstructorsApp\ConstructorsApp\obj\Debug\net11.0\ConstructorsApp.sourcelink.json
+C:\Users\fpantoja\source\repos\ConstructorsApp\ConstructorsApp\obj\Debug\net11.0\ConstructorsApp.dll
+C:\Users\fpantoja\source\repos\ConstructorsApp\ConstructorsApp\obj\Debug\net11.0\refint\ConstructorsApp.dll
+C:\Users\fpantoja\source\repos\ConstructorsApp\ConstructorsApp\obj\Debug\net11.0\ConstructorsApp.pdb
+C:\Users\fpantoja\source\repos\ConstructorsApp\ConstructorsApp\obj\Debug\net11.0\ConstructorsApp.genruntimeconfig.cache
+C:\Users\fpantoja\source\repos\ConstructorsApp\ConstructorsApp\obj\Debug\net11.0\ref\ConstructorsApp.dll
+C:\Users\fpantoja\source\repos\ConstructorsApp\ConstructorsApp\obj\Debug\net11.0\Construc.58678436.Up2Date

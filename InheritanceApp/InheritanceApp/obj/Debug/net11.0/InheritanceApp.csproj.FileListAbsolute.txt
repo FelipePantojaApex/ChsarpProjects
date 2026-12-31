@@ -1,0 +1,17 @@
+C:\Users\fpantoja\source\repos\InheritanceApp\InheritanceApp\bin\Debug\net11.0\InheritanceApp.exe
+C:\Users\fpantoja\source\repos\InheritanceApp\InheritanceApp\bin\Debug\net11.0\InheritanceApp.deps.json
+C:\Users\fpantoja\source\repos\InheritanceApp\InheritanceApp\bin\Debug\net11.0\InheritanceApp.runtimeconfig.json
+C:\Users\fpantoja\source\repos\InheritanceApp\InheritanceApp\bin\Debug\net11.0\InheritanceApp.runtimeconfig.dev.json
+C:\Users\fpantoja\source\repos\InheritanceApp\InheritanceApp\bin\Debug\net11.0\InheritanceApp.dll
+C:\Users\fpantoja\source\repos\InheritanceApp\InheritanceApp\bin\Debug\net11.0\InheritanceApp.pdb
+C:\Users\fpantoja\source\repos\InheritanceApp\InheritanceApp\obj\Debug\net11.0\InheritanceApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fpantoja\source\repos\InheritanceApp\InheritanceApp\obj\Debug\net11.0\InheritanceApp.AssemblyInfoInputs.cache
+C:\Users\fpantoja\source\repos\InheritanceApp\InheritanceApp\obj\Debug\net11.0\InheritanceApp.AssemblyInfo.cs
+C:\Users\fpantoja\source\repos\InheritanceApp\InheritanceApp\obj\Debug\net11.0\InheritanceApp.csproj.CoreCompileInputs.cache
+C:\Users\fpantoja\source\repos\InheritanceApp\InheritanceApp\obj\Debug\net11.0\InheritanceApp.sourcelink.json
+C:\Users\fpantoja\source\repos\InheritanceApp\InheritanceApp\obj\Debug\net11.0\InheritanceApp.dll
+C:\Users\fpantoja\source\repos\InheritanceApp\InheritanceApp\obj\Debug\net11.0\refint\InheritanceApp.dll
+C:\Users\fpantoja\source\repos\InheritanceApp\InheritanceApp\obj\Debug\net11.0\InheritanceApp.pdb
+C:\Users\fpantoja\source\repos\InheritanceApp\InheritanceApp\obj\Debug\net11.0\InheritanceApp.genruntimeconfig.cache
+C:\Users\fpantoja\source\repos\InheritanceApp\InheritanceApp\obj\Debug\net11.0\ref\InheritanceApp.dll
+C:\Users\fpantoja\source\repos\InheritanceApp\InheritanceApp\obj\Debug\net11.0\Inherita.DA1E9FA1.Up2Date

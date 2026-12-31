@@ -1,0 +1,17 @@
+C:\Users\fpantoja\source\repos\PropertiesPOOStudent\PropertiesPOOStudent\bin\Debug\net11.0\PropertiesPOOStudent.exe
+C:\Users\fpantoja\source\repos\PropertiesPOOStudent\PropertiesPOOStudent\bin\Debug\net11.0\PropertiesPOOStudent.deps.json
+C:\Users\fpantoja\source\repos\PropertiesPOOStudent\PropertiesPOOStudent\bin\Debug\net11.0\PropertiesPOOStudent.runtimeconfig.json
+C:\Users\fpantoja\source\repos\PropertiesPOOStudent\PropertiesPOOStudent\bin\Debug\net11.0\PropertiesPOOStudent.runtimeconfig.dev.json
+C:\Users\fpantoja\source\repos\PropertiesPOOStudent\PropertiesPOOStudent\bin\Debug\net11.0\PropertiesPOOStudent.dll
+C:\Users\fpantoja\source\repos\PropertiesPOOStudent\PropertiesPOOStudent\bin\Debug\net11.0\PropertiesPOOStudent.pdb
+C:\Users\fpantoja\source\repos\PropertiesPOOStudent\PropertiesPOOStudent\obj\Debug\net11.0\PropertiesPOOStudent.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fpantoja\source\repos\PropertiesPOOStudent\PropertiesPOOStudent\obj\Debug\net11.0\PropertiesPOOStudent.AssemblyInfoInputs.cache
+C:\Users\fpantoja\source\repos\PropertiesPOOStudent\PropertiesPOOStudent\obj\Debug\net11.0\PropertiesPOOStudent.AssemblyInfo.cs
+C:\Users\fpantoja\source\repos\PropertiesPOOStudent\PropertiesPOOStudent\obj\Debug\net11.0\PropertiesPOOStudent.csproj.CoreCompileInputs.cache
+C:\Users\fpantoja\source\repos\PropertiesPOOStudent\PropertiesPOOStudent\obj\Debug\net11.0\PropertiesPOOStudent.sourcelink.json
+C:\Users\fpantoja\source\repos\PropertiesPOOStudent\PropertiesPOOStudent\obj\Debug\net11.0\PropertiesPOOStudent.dll
+C:\Users\fpantoja\source\repos\PropertiesPOOStudent\PropertiesPOOStudent\obj\Debug\net11.0\refint\PropertiesPOOStudent.dll
+C:\Users\fpantoja\source\repos\PropertiesPOOStudent\PropertiesPOOStudent\obj\Debug\net11.0\PropertiesPOOStudent.pdb
+C:\Users\fpantoja\source\repos\PropertiesPOOStudent\PropertiesPOOStudent\obj\Debug\net11.0\PropertiesPOOStudent.genruntimeconfig.cache
+C:\Users\fpantoja\source\repos\PropertiesPOOStudent\PropertiesPOOStudent\obj\Debug\net11.0\ref\PropertiesPOOStudent.dll
+C:\Users\fpantoja\source\repos\PropertiesPOOStudent\PropertiesPOOStudent\obj\Debug\net11.0\Properti.E0C3A531.Up2Date
